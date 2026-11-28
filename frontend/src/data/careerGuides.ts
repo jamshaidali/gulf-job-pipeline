@@ -760,6 +760,105 @@ const raw: GuideInput[] = [
       },
     ],
   },
+
+  /* ---------------------------------------------------------------- Skills */
+  {
+    slug: 'skills-to-put-on-a-resume',
+    title: 'Skills to Put on a Resume: What to List, Where, and How',
+    metaTitle: 'Skills to Put on a Resume (With Examples)',
+    excerpt:
+      'How to choose the skills for your resume, where to put them, and how to prove them. Includes a before-and-after skills section and a plain way to handle soft skills.',
+    market: 'Resume Writing',
+    category: 'Examples',
+    ...NOV,
+    highlights: [
+      'A three-pile method for deciding what to list',
+      'Why a skill without proof is weak, and where the proof goes',
+      'A before-and-after skills section',
+      'What to do with soft skills, career changes and thin experience',
+    ],
+    sections: [
+      {
+        h: 'Start with the job, not with yourself',
+        blocks: [
+          p('Most people build a skills section by listing everything they can think of. That produces a long block that nobody reads. A better first step is to open the job posting and mark every skill, tool and qualification it mentions.'),
+          p('Then sort what you know into three piles:'),
+          ol(
+            'Asked for, and you have it. These go in, near the top.',
+            'Not asked for, but you have it and it is useful for the role. Keep a few of the strongest.',
+            'Asked for, and you do not have it. Leave it off. If it is close to something you do have, you can mention the related skill in a bullet and say so honestly in the interview.'
+          ),
+          p('The first pile does most of the work. The third pile is not a failure; no one matches every line of a posting.'),
+        ],
+      },
+      {
+        h: 'Hard skills, soft skills and everything else',
+        blocks: [
+          p('Hard skills are things you can be taught and tested on: a programming language, bookkeeping software, a welding certification, fluent Arabic. Soft skills are how you work: communicating, leading, handling pressure. Then there are qualifications: licences, certificates and degrees.'),
+          p('All three belong on a resume, but not in the same place. Hard skills and qualifications fit a skills section well. Soft skills are better shown than listed, which I come back to below.'),
+        ],
+      },
+      {
+        h: 'A skill without proof is just a word',
+        blocks: [
+          p('Anyone can write "Excel". What makes a reader believe it is a bullet that shows you used it for something. So every important skill should appear twice: once in your skills section, so a search or a quick scan finds it, and once inside a bullet that shows it in use.'),
+          ex('Skills: Excel, reporting', 'Built a weekly sales dashboard in Excel with pivot tables and lookups that replaced three manual reports and saved the team about two hours a week.'),
+          p('The numbers in that example are invented for illustration. Use your own, and if you do not have exact figures, describe the scale instead.'),
+        ],
+      },
+      {
+        h: 'How to lay the section out',
+        blocks: [
+          ul(
+            'Group related skills, for example "Tools", "Languages" and "Certifications", so a reader can find what they want in seconds.',
+            'Put the skills the job asks for first within each group.',
+            'Write names the way the employer does. If the posting says "Google Analytics", do not shorten it to "GA".',
+            'Skip skill bars, star ratings and percentages. "Excel 80%" tells nobody anything, and graphics do not survive being read by software.',
+            'Keep it to what you can discuss. A dozen or so skills you could talk about for two minutes each is plenty.'
+          ),
+        ],
+      },
+      {
+        h: 'A skills section, before and after',
+        blocks: [
+          p('Here is an invented marketing coordinator applying for a social media role whose posting asks for scheduling tools, short-form video, analytics and copywriting.'),
+          ex(
+            'Skills: Microsoft Office, communication, hard-working, team player, social media, creative, computers, multitasking',
+            'Social media: Instagram, TikTok, LinkedIn, Buffer scheduling. Content: short-form video editing in CapCut, copywriting. Analytics: Google Analytics, Meta Business Suite reports.'
+          ),
+          p('The second version is shorter, uses the posting\'s own terms, and every item is something that can be shown in a bullet. The qualities in the first version, such as "creative" and "team player", go into the experience section as results, not adjectives.'),
+        ],
+      },
+      {
+        h: 'Soft skills: show, do not tell',
+        blocks: [
+          p('"Excellent communicator" is a claim. "Presented monthly results to a leadership team of eight and rewrote the onboarding guide that new hires still use" is evidence of communication without using the word.'),
+          p('If a posting names a soft skill, such as "stakeholder management", use that phrase once where it truthfully fits, in a bullet that shows you doing it. That way both the person and the keyword search are satisfied.'),
+        ],
+      },
+      {
+        h: 'Situations that need a different approach',
+        blocks: [
+          p('Changing careers: put the skills that carry over first, such as project coordination, data analysis, or customer handling, and use the posting\'s language for them. Add any new course or certificate right beside them.'),
+          p('Student or recent graduate: list the tools and languages you used in coursework and projects, and link the work. A project that uses Python is evidence of Python. See the guide on writing a resume with no work experience.'),
+          p('Senior roles: cut the tools everyone assumes you know. A director does not need "Microsoft Word". Spend the space on the areas you lead.'),
+        ],
+      },
+      {
+        h: 'Common mistakes',
+        blocks: [
+          ul(
+            'Listing every tool you have ever opened',
+            'Copying the whole job posting into your skills block',
+            'Claiming a skill you cannot discuss, which tends to come up in the interview',
+            'Using vague entries such as "computer skills" or "good with people"',
+            'Leaving out the skill the posting asks for most, even though you have it'
+          ),
+          p('To see what your resume is missing for a particular job, paste the posting and your resume into the RateYourCV ATS Scanner. It lists the posting\'s skills and keywords that your resume does not mention. Add only the ones that are true for you, then work them into your bullets.'),
+        ],
+      },
+    ],
+  },
 ];
 
 export const careerGuides: CareerGuide[] = raw.map((g) => ({

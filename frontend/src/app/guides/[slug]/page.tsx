@@ -195,9 +195,12 @@ export default async function SingleGuidePage({ params }: GuidePageProps) {
         <nav aria-label="More guides" className="mt-12 space-y-3">
           <h2 className="text-lg font-black text-slate-900">More guides</h2>
           <ul className="grid gap-2 sm:grid-cols-2">
-            {careerGuides
+            {(() => {
+              // The next four guides after this one (wrapping around), so every guide gets internal links.
+              const at = careerGuides.findIndex((g) => g.slug === guide.slug);
+              return [1, 2, 3, 4].map((n) => careerGuides[(at + n) % careerGuides.length]);
+            })()
               .filter((g) => g.slug !== guide.slug)
-              .slice(0, 4)
               .map((g) => (
                 <li key={g.slug}>
                   <Link
