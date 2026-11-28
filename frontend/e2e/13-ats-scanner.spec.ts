@@ -18,8 +18,8 @@ test.describe('ATS Resume Scanner & Job Description Fit Engine', () => {
     await expect(page.getByRole('button', { name: /Scan Resume Against Job Description/i })).toBeVisible();
   });
 
-  test('should prefill data when clicking Load Sample Gulf Tech Job', async ({ page }) => {
-    const loadSampleBtn = page.getByRole('button', { name: /Load Sample Gulf Tech Job/i }).first();
+  test('should prefill data when clicking Load Sample Tech Job', async ({ page }) => {
+    const loadSampleBtn = page.getByRole('button', { name: /Load Sample Tech Job/i }).first();
     await expect(loadSampleBtn).toBeVisible();
     await loadSampleBtn.click();
 
@@ -37,7 +37,7 @@ test.describe('ATS Resume Scanner & Job Description Fit Engine', () => {
 
   test('should run scan and display circular ATS score, verdict, and sub-scores', async ({ page }) => {
     // Load sample
-    await page.getByRole('button', { name: /Load Sample Gulf Tech Job/i }).first().click();
+    await page.getByRole('button', { name: /Load Sample Tech Job/i }).first().click();
 
     // Click scan
     const scanBtn = page.getByRole('button', { name: /Scan Resume Against Job Description/i });
@@ -56,7 +56,7 @@ test.describe('ATS Resume Scanner & Job Description Fit Engine', () => {
 
   test('should navigate between diagnostic tabs and reveal tailored bullets & templates', async ({ page }) => {
     // Load sample & run scan
-    await page.getByRole('button', { name: /Load Sample Gulf Tech Job/i }).first().click();
+    await page.getByRole('button', { name: /Load Sample Tech Job/i }).first().click();
     await page.getByRole('button', { name: /Scan Resume Against Job Description/i }).click();
 
     await expect(page.getByText(/ATS Score/i).first()).toBeVisible({ timeout: 15000 });

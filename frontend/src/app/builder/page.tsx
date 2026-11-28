@@ -1,5 +1,6 @@
 'use client';
 
+import ToolExplainer from '@/components/seo/ToolExplainer';
 import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import Navbar from '@/components/Navbar';
@@ -2919,6 +2920,48 @@ ${educations.map(ed => `${ed.degree} - ${ed.institution} (${ed.year})${ed.honors
             showNotice('Account verified! Template unlocked.');
           }
         }}
+      />
+
+      <ToolExplainer
+        id="about-resume-builder"
+        title="A free online resume builder with a live preview"
+        intro="Type your details on one side and watch the resume update on the other. What you see in the preview is what you download, in PDF or Word."
+        steps={[
+          { title: 'Start with what you have', text: 'Import an existing PDF, DOCX or TXT resume, paste your text, or begin from the sample and replace it with your own details.' },
+          { title: 'Choose a template and style', text: 'Pick from 500+ templates: single-column layouts that are easy for ATS software to read, or designer layouts with a sidebar and an optional photo. Change the font and accent colour to suit you.' },
+          { title: 'Edit each section', text: 'Fill in contact details, summary, experience, skills, education and projects. Your work is saved in your browser as you go.' },
+          { title: 'Download', text: 'Download a PDF, or an editable Word file if you want to keep working in Word. Downloading needs a free account.' },
+        ]}
+        getTitle="What you get"
+        gets={[
+          'A live preview that matches the file you download',
+          'Real, selectable text in the PDF, not an image of text',
+          'Five font styles and a choice of accent colours',
+          'Saved versions of your resume, so you can keep one per job and switch between them',
+          'If you arrive from the ATS Scanner, its suggestions appear at the top of the editor so you can apply or undo them',
+        ]}
+        limitsTitle="Good to know"
+        limits={[
+          'A free account is needed to download. Browsing templates and editing in the preview does not need one.',
+          'Saved versions live in your browser. Clearing site data removes them, so download a copy of anything important.',
+          'The Word file follows the PDF closely but not exactly. Some bullet styles and column layouts are simplified.',
+          'Designer templates with a sidebar or photo are great for sending to a person, but strict ATS software may read them poorly. Use a single-column template for online application forms.',
+          'The AI Quantify button adds a fill-in-the-blank for your real result. It does not make up numbers.',
+        ]}
+        faqs={[
+          { q: 'Is the resume builder free?', a: 'You can use the builder and see the live preview for free. Downloading your resume needs a free account.' },
+          { q: 'Can I import my existing resume?', a: 'Yes. Upload a PDF, DOCX or TXT file (up to 5 MB) or paste the text, and the builder fills in your details so you can edit them.' },
+          { q: 'Can I download my resume as a Word file?', a: 'Yes. Every template exports to PDF and to an editable Word (.docx) file.' },
+          { q: 'Will my resume pass applicant tracking systems?', a: 'No tool can promise how a particular employer\'s software will read a resume. Single-column templates with standard headings and real text are the safest choice, and the ATS Scanner can check your resume against a specific job posting.' },
+          { q: 'Can I add a photo?', a: 'Yes, in the designer templates that have a photo. It is optional. In some countries a photo is common and in others it is discouraged, so check local norms and the job posting.' },
+          { q: 'Can I keep different versions for different jobs?', a: 'Yes. Your saved resumes appear in the editor so you can switch between them. They are kept in your browser.' },
+        ]}
+        links={[
+          { href: '/guides/how-to-write-a-resume-summary', label: 'How to write a resume summary', note: 'Examples for different situations' },
+          { href: '/guides/resume-bullet-points-xyz-formula', label: 'Resume bullet points: the X-Y-Z formula', note: 'Turn duties into results' },
+          { href: '/guides/resume-with-no-experience', label: 'A resume with no work experience', note: 'For students and freshers' },
+          { href: '/templates', label: 'Browse all templates', note: '500+ styles, ATS-safe and designer' },
+        ]}
       />
 
       <Footer />

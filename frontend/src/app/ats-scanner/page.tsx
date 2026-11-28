@@ -1,5 +1,6 @@
 'use client';
 
+import ToolExplainer from '@/components/seo/ToolExplainer';
 import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
@@ -1331,6 +1332,47 @@ export default function ATSScannerPage() {
         </section>
 
       </main>
+
+      <ToolExplainer
+        id="about-ats-resume-checker"
+        title="How the free ATS resume checker works"
+        intro="The scanner compares the text of your resume with the text of one job posting, and shows where they line up and where they do not. It takes about a minute, and you can use it without an account."
+        steps={[
+          { title: 'Paste the job description', text: 'Copy the whole posting, including the requirements. The more of it you paste, the better the comparison.' },
+          { title: 'Add your resume', text: 'Upload a PDF, DOCX or TXT file (up to 5 MB), or paste your resume text.' },
+          { title: 'Read the results', text: 'You see a match estimate, the skills and keywords from the posting that your resume does not mention, and notes on structure such as missing sections or contact details.' },
+          { title: 'Fix it and check again', text: 'Open the builder, apply the suggestions that are true for you, and scan again to see what changed.' },
+        ]}
+        getTitle="What the match estimate is made of"
+        gets={[
+          'Hard skills, 35%: required tools and technologies from the posting that appear in your resume',
+          'Keyword coverage, 20%: how many of the posting\'s most repeated terms you use',
+          'Soft skills, 15%: skills such as communication or leadership that the posting mentions',
+          'Experience level, 15%: whether your experience looks in line with the role',
+          'Formatting checks, 15%: standard sections and contact details',
+        ]}
+        limitsTitle="What it does not do"
+        limits={[
+          'The score is our own estimate. It is not a score from any employer\'s system, and other tools will show different numbers.',
+          'The hard-skills part checks a built-in list of technical skills, so it says the most about software and technical roles. For other jobs, keyword coverage tells you more.',
+          'It cannot judge how strong your achievements are, or whether you meet visa, location or salary requirements.',
+          'A high number does not mean an interview. Treat it as a way to spot gaps.',
+        ]}
+        faqs={[
+          { q: 'Is the ATS resume checker free?', a: 'Yes. It is free to use at the moment, and you can run a scan without creating an account.' },
+          { q: 'Which file types can I upload?', a: 'PDF, DOCX, DOC, TXT and Markdown files up to 5 MB. You can also paste your resume as text.' },
+          { q: 'What is a good ATS score?', a: 'There is no official pass mark. Use the number to compare versions of your own resume against one job, and focus on closing real gaps, not on reaching a particular figure.' },
+          { q: 'Why does my non-technical resume show few matched hard skills?', a: 'That part of the estimate looks for technical skills from a built-in list. For roles like customer success, marketing or finance, look at keyword coverage and the missing-keyword list instead.' },
+          { q: 'Do you keep my resume?', a: 'The uploaded file is read from a temporary location and removed once its text has been extracted. See the Privacy Policy for details.' },
+          { q: 'Should I add every missing keyword?', a: 'No. Add only skills and terms you really have, in places where they fit naturally. Listing skills you do not have can cost you at the interview stage.' },
+        ]}
+        links={[
+          { href: '/guides/what-is-an-ats-score-and-how-to-improve-it', label: 'What is an ATS score and how to improve it', note: 'What the number means and its limits' },
+          { href: '/guides/ats-resume-optimization-checklist-2026', label: 'The ATS resume checklist', note: 'Layout and wording that read well' },
+          { href: '/guides/how-to-tailor-your-resume-to-a-job-description', label: 'How to tailor your resume to a job', note: 'With a worked example' },
+          { href: '/builder', label: 'Open the resume builder', note: 'Apply the fixes and download' },
+        ]}
+      />
 
       <Footer />
 
