@@ -38,7 +38,7 @@ export default function GuidesPage() {
     description: 'Resume optimization and interview blueprints for modern professionals.',
     publisher: {
       '@type': 'Organization',
-      name: 'RateYourCV AI',
+      name: 'RateYourCV',
       url: 'https://rateyourcv.com'
     }
   };

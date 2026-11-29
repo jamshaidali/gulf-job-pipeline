@@ -133,6 +133,13 @@ export default function HomePage() {
     '@context': 'https://schema.org',
     '@graph': [
       {
+        '@type': 'Organization',
+        name: 'RateYourCV',
+        url: 'https://rateyourcv.com',
+        description:
+          'RateYourCV is a free website for building resumes and CVs and checking them against job descriptions, with 500+ templates and PDF and Word downloads.',
+      },
+      {
         '@type': 'WebSite',
         name: 'RateYourCV',
         url: 'https://rateyourcv.com',
@@ -141,7 +148,7 @@ export default function HomePage() {
       },
       {
         '@type': 'SoftwareApplication',
-        name: 'RateYourCV AI Resume Builder & ATS Checker',
+        name: 'RateYourCV',
         applicationCategory: 'BusinessApplication',
         operatingSystem: 'Web',
         url: 'https://rateyourcv.com',

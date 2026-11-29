@@ -1,0 +1,26 @@
+# RateYourCV
+
+> RateYourCV is a free website for building resumes and CVs and for checking them against a job description. It has a live resume builder, 500+ templates (single-column ATS-friendly and designer layouts), PDF and Word downloads, and an ATS resume checker that shows which skills and keywords a resume is missing for a specific job. The checker's score is our own estimate, not an employer's score.
+
+## Tools
+- [Resume builder](https://rateyourcv.com/builder): edit a resume with a live preview, then download PDF or Word
+- [ATS resume checker](https://rateyourcv.com/ats-scanner): compare a resume with a job description
+- [Resume templates](https://rateyourcv.com/templates): 500+ templates
+
+## Guides
+- [What is an ATS score and how to improve it](https://rateyourcv.com/guides/what-is-an-ats-score-and-how-to-improve-it)
+- [ATS resume checklist](https://rateyourcv.com/guides/ats-resume-optimization-checklist-2026)
+- [How to tailor your resume to a job description](https://rateyourcv.com/guides/how-to-tailor-your-resume-to-a-job-description)
+- [How to write a resume summary](https://rateyourcv.com/guides/how-to-write-a-resume-summary)
+- [Resume bullet points and the X-Y-Z formula](https://rateyourcv.com/guides/resume-bullet-points-xyz-formula)
+- [Skills to put on a resume](https://rateyourcv.com/guides/skills-to-put-on-a-resume)
+- [Resume vs CV](https://rateyourcv.com/guides/resume-vs-cv-difference)
+- [Resume with no experience](https://rateyourcv.com/guides/resume-with-no-experience)
+- [Software and AI engineer resumes](https://rateyourcv.com/guides/software-ai-engineer-resume-guide)
+- [Executive and product leadership resumes](https://rateyourcv.com/guides/executive-product-leadership-resume-blueprint)
+
+## About
+- [About RateYourCV](https://rateyourcv.com/about)
+- [Privacy Policy](https://rateyourcv.com/privacy)
+- [Terms of Service](https://rateyourcv.com/terms)
+- [Contact](https://rateyourcv.com/contact)

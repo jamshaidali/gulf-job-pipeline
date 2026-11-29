@@ -53,6 +53,8 @@ export default async function SingleGuidePage({ params }: GuidePageProps) {
     '@type': 'Article',
     headline: guide.title,
     description: guide.excerpt,
+    abstract: guide.answer,
+    image: 'https://rateyourcv.com/opengraph-image',
     datePublished: guide.publishedISO,
     dateModified: guide.publishedISO,
     mainEntityOfPage: `https://rateyourcv.com/guides/${guide.slug}`,
@@ -63,7 +65,7 @@ export default async function SingleGuidePage({ params }: GuidePageProps) {
     },
     publisher: {
       '@type': 'Organization',
-      name: 'RateYourCV AI',
+      name: 'RateYourCV',
       url: 'https://rateyourcv.com'
     }
   };
@@ -73,6 +75,20 @@ export default async function SingleGuidePage({ params }: GuidePageProps) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: serializeJsonLd({
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://rateyourcv.com' },
+              { '@type': 'ListItem', position: 2, name: 'Guides', item: 'https://rateyourcv.com/guides' },
+              { '@type': 'ListItem', position: 3, name: guide.metaTitle, item: `https://rateyourcv.com/guides/${guide.slug}` },
+            ],
+          }),
+        }}
       />
       <Navbar />
 
@@ -125,6 +141,12 @@ export default async function SingleGuidePage({ params }: GuidePageProps) {
             </div>
           </div>
         </header>
+
+        {/* Short answer: a direct, quotable summary near the top */}
+        <div className="p-5 rounded-2xl bg-white border-l-4 border-indigo-500 border border-slate-200 mb-6">
+          <div className="text-[11px] font-black uppercase tracking-wider text-indigo-700 mb-1">Short answer</div>
+          <p className="text-sm sm:text-base text-slate-800 leading-relaxed font-medium">{guide.answer}</p>
+        </div>
 
         {/* Key Takeaways Box */}
         <div className="p-5 sm:p-6 bg-gradient-to-br from-indigo-50/80 via-sky-50/50 to-slate-50 rounded-2xl border border-indigo-100 mb-10 space-y-3">
@@ -219,7 +241,7 @@ export default async function SingleGuidePage({ params }: GuidePageProps) {
         <div className="mt-12 p-8 bg-slate-900 text-white rounded-3xl border border-slate-800 shadow-xl space-y-4 text-center">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-950 text-cyan-300 text-xs font-bold border border-cyan-800">
             <Sparkles className="w-3.5 h-3.5 text-cyan-400" />
-            <span>Apply These Strategies With RateYourCV AI</span>
+            <span>Try it in RateYourCV</span>
           </div>
           <h3 className="text-xl sm:text-2xl font-black tracking-tight">
             Want to see how your CV scores against your target role?

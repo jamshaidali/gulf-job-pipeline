@@ -49,9 +49,10 @@ export default function Footer() {
 
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
           <div>
-            &copy; 2026 RateYourCV AI. All rights reserved.
+            &copy; 2026 RateYourCV. All rights reserved.
           </div>
           <nav aria-label="Legal" className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+            <Link href="/about" className="hover:text-white transition">About</Link>
             <Link href="/privacy" className="hover:text-white transition">Privacy</Link>
             <Link href="/terms" className="hover:text-white transition">Terms</Link>
             <Link href="/contact" className="hover:text-white transition">Contact</Link>

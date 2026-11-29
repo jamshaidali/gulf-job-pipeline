@@ -16,6 +16,8 @@ export interface CareerGuide {
   title: string;
   /** <title> text, kept short so Google does not cut it off. "| RateYourCV" is added by the page. */
   metaTitle: string;
+  /** One or two sentences that answer the guide's main question directly (shown near the top). */
+  answer: string;
   excerpt: string;
   market: string;
   category: string;
@@ -50,6 +52,7 @@ const raw: GuideInput[] = [
     slug: 'ats-resume-optimization-checklist-2026',
     title: 'The 2026 ATS Resume Checklist: What Actually Goes Wrong',
     metaTitle: 'ATS Resume Checklist for 2026',
+    answer: "To read well in applicant tracking systems, use a single-column layout, standard section headings, real selectable text, consistent dates and the job posting's own keywords where they are true. A quick test: copy your resume into a plain text editor, and if it comes out in the right order it is easy for software to read.",
     excerpt:
       'Most resume problems with applicant tracking systems come from a handful of layout and wording choices. A short checklist of what to fix before you hit submit.',
     market: 'ATS Optimization',
@@ -138,6 +141,7 @@ const raw: GuideInput[] = [
     slug: 'software-ai-engineer-resume-guide',
     title: 'Software and AI Engineer Resumes: What to Show and What to Cut',
     metaTitle: 'Software Engineer Resume Guide (2026)',
+    answer: "A software or AI engineer resume should open with a short summary and a grouped skills list, then show in bullets what you built, with which tools and what changed. Link your code, keep it to one or two pages, and cut technologies you cannot discuss.",
     excerpt:
       'A practical guide to writing a software, cloud or AI engineer resume: how to describe real work, how to organise skills, and what to leave off.',
     market: 'Engineering & AI',
@@ -229,6 +233,7 @@ const raw: GuideInput[] = [
     slug: 'executive-product-leadership-resume-blueprint',
     title: 'Executive and Product Leadership Resumes: Show Scope, Not Tasks',
     metaTitle: 'Executive & Product Leader Resume Guide',
+    answer: "A senior resume should show scope first: the size of the team, budget or product you ran and what changed because of your decisions. Keep it to two pages in a plain layout, and use only numbers you can stand behind.",
     excerpt:
       'Senior resumes get read by people who already assume you can do the work. How to show the size of what you ran and what changed because of it.',
     market: 'Executive & Product',
@@ -311,6 +316,7 @@ const raw: GuideInput[] = [
     slug: 'how-to-tailor-your-resume-to-a-job-description',
     title: 'How to Tailor Your Resume to a Job Description, With a Worked Example',
     metaTitle: 'How to Tailor Your Resume to a Job',
+    answer: "To tailor a resume, keep a master copy, read the job posting for the skills and requirements it repeats, then reword your summary, skills and top bullets using the posting's language where it is true. Leave dates, job titles and qualifications unchanged.",
     excerpt:
       'Tailoring means choosing which true things to put first and describing them in the employer\'s language. A step-by-step method with a worked example.',
     market: 'Job Applications',
@@ -385,6 +391,7 @@ const raw: GuideInput[] = [
     slug: 'how-to-write-a-resume-summary',
     title: 'How to Write a Resume Summary That Gets Read',
     metaTitle: 'How to Write a Resume Summary',
+    answer: "A resume summary is two to four lines that state your job title and experience, your strongest skills for the role, and one real result or the kind of work you do. Write it last and adjust it for each job.",
     excerpt:
       'A resume summary is two to four lines that tell the reader who you are and why you fit the job. A simple method, several examples, and the phrases to drop.',
     market: 'Resume Writing',
@@ -460,6 +467,7 @@ const raw: GuideInput[] = [
     slug: 'what-is-an-ats-score-and-how-to-improve-it',
     title: 'What Is an ATS Score? What It Measures and How to Raise It Honestly',
     metaTitle: 'What Is an ATS Score and How to Improve It',
+    answer: "An ATS score is a resume checker's estimate of how closely your resume matches one job description. It is not an official employer score, and it is most useful for comparing versions of your own resume against the same job.",
     excerpt:
       'An ATS score is a checker\'s estimate of how well your resume matches one job. What it measures, where it falls short, and a worked example that went from 30% to 68%.',
     market: 'ATS Optimization',
@@ -529,6 +537,7 @@ const raw: GuideInput[] = [
     slug: 'resume-bullet-points-xyz-formula',
     title: 'Resume Bullet Points: Turning Duties Into Results With the X-Y-Z Formula',
     metaTitle: 'Resume Bullet Points: The X-Y-Z Formula',
+    answer: "The X-Y-Z formula writes each resume bullet as: accomplished [X], as measured by [Y], by doing [Z]. It turns duties into results; when you have no exact numbers, describe scale, frequency or before-and-after changes instead of inventing a figure.",
     excerpt:
       'The X-Y-Z formula, popularised by former Google people-operations head Laszlo Bock, turns "responsible for" into something a reader can picture. How to use it, and what to do without numbers.',
     market: 'Resume Writing',
@@ -612,6 +621,7 @@ const raw: GuideInput[] = [
     slug: 'resume-vs-cv-difference',
     title: 'Resume vs CV: Which Word Means What, and Where',
     metaTitle: 'Resume vs CV: What Is the Difference?',
+    answer: "In the US and Canada a resume is a short tailored summary and a CV is a long academic record. In the UK, Europe, Australia and many other places, \"CV\" is the normal word for a standard job application of about two pages. Follow what the job posting asks for.",
     excerpt:
       'In some countries a resume and a CV are the same document; in others they are not. What the words usually mean in the US, the UK, the Gulf and South Asia, and how to avoid sending the wrong one.',
     market: 'Resume Basics',
@@ -682,6 +692,7 @@ const raw: GuideInput[] = [
     slug: 'resume-with-no-experience',
     title: 'A Resume With No Work Experience: A Guide for Students and Freshers',
     metaTitle: 'Resume With No Experience: Student Guide',
+    answer: "With no work history, build a one-page resume from your education, projects, internships, volunteering and skills. Describe each project like a job: what you built, with which tools, and what happened.",
     excerpt:
       'Everything you need to build a first resume from education, projects, volunteering and skills, including how to write bullets for work that was not a job.',
     market: 'Early Career',
@@ -766,6 +777,7 @@ const raw: GuideInput[] = [
     slug: 'skills-to-put-on-a-resume',
     title: 'Skills to Put on a Resume: What to List, Where, and How',
     metaTitle: 'Skills to Put on a Resume (With Examples)',
+    answer: "List the skills the job posting asks for that you genuinely have, grouped by type, and show each important one in a bullet as proof. Leave out skill bars, vague adjectives and anything you could not discuss in an interview.",
     excerpt:
       'How to choose the skills for your resume, where to put them, and how to prove them. Includes a before-and-after skills section and a plain way to handle soft skills.',
     market: 'Resume Writing',
