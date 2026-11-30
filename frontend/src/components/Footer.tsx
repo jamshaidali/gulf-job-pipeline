@@ -1,3 +1,4 @@
+import { careerGuides } from '@/data/careerGuides';
 import React from 'react';
 import Link from 'next/link';
 import { Zap } from 'lucide-react';
@@ -39,9 +40,12 @@ export default function Footer() {
           <div className="space-y-3">
             <div className="text-xs font-bold text-white uppercase tracking-wider">Career Resources</div>
             <ul className="space-y-2 text-xs">
-              <li><Link href="/guides/software-ai-engineer-resume-guide" className="hover:text-white transition">Engineering &amp; AI Resume Guide</Link></li>
-              <li><Link href="/guides/executive-product-leadership-resume-blueprint" className="hover:text-white transition">Executive &amp; Product CV Blueprint</Link></li>
-              <li><Link href="/guides/ats-resume-optimization-checklist-2026" className="hover:text-white transition">ATS CV Optimization Checklist</Link></li>
+              {careerGuides.map((g) => (
+                <li key={g.slug}>
+                  <Link href={`/guides/${g.slug}`} className="hover:text-white transition">{g.metaTitle}</Link>
+                </li>
+              ))}
+              <li><Link href="/guides" className="hover:text-white transition font-semibold">All guides &rarr;</Link></li>
               <li><Link href="/#faq" className="hover:text-white transition">Frequently Asked Questions</Link></li>
             </ul>
           </div>

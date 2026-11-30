@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     canonical: '/register',
   },
   robots: {
-    index: true,
+    index: false,
     follow: true,
   },
 };
